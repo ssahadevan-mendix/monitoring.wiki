@@ -1,6 +1,6 @@
 Welcome to the monitoring wiki!
 
-Image showing some 
+Image showing the Mendix mentrics in the Prometheus UI
 
 
 
